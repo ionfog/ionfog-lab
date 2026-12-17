@@ -1,0 +1,20 @@
+.ion-particles{color:#181919;container-type:inline-size;font:14px/1.5 system-ui,sans-serif}
+.ion-particles .particle-canvas-wrap{height:clamp(260px,76cqw,620px);position:relative}
+.ion-particles :is(canvas,svg){position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ion-particles [data-sculpture]{cursor:grab;touch-action:pan-y;pointer-events:auto}
+.ion-particles [data-sculpture].is-dragging{cursor:grabbing}
+.ion-particles[data-paused=true] canvas{cursor:default}
+.ion-particles :is(svg,.sculpture-backup){display:none}
+.ion-particles[data-render=canvas] .sculpture-backup,.ion-particles[data-render=fallback] svg{display:block}
+.ion-particles:is([data-render=canvas],[data-render=fallback]) [data-sculpture]{opacity:0}
+.ion-particles[data-render=fallback] :is(.ion-controls,.ion-help,.stage-coordinate){display:none}
+.ion-particles[data-render=fallback]::after{content:'静态预览 · 当前环境无法绘制粒子'}
+.ion-particles .stage-coordinate{position:absolute;right:0;top:12px;font:12px monospace;pointer-events:none}
+.ion-particles .ion-controls,.ion-particles .ion-controls>div{display:flex;gap:4px}
+.ion-particles .ion-controls{border-top:1px solid #babbb8;padding-top:14px;justify-content:space-between;flex-wrap:wrap}
+.ion-particles button{font:inherit;cursor:pointer;background:transparent;border:1px solid transparent;min-height:44px;padding:0 15px;color:inherit}
+.ion-particles button:hover{border-color:currentColor}
+.ion-particles button[aria-pressed=true]{background:#181919;color:white}
+.ion-particles button:disabled{opacity:.45;cursor:default}
+.ion-particles .ion-help{font-size:13px;color:#575956;margin:14px 0}
+@container (max-width:490px){.ion-particles button{padding:0 7px;font-size:13px}.ion-particles .ion-controls,.ion-particles .ion-controls>div{gap:0}}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粒子雕塑 · Ionfog Lab</title>
+<link rel="stylesheet" href="components/particles/particles.css">
+<script defer src="components/particles/particles.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:90%;max-width:1450px;background:#f8f8f5;color:#181919;font:16px/1.8 system-ui,sans-serif}
+header,footer,summary{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #c5c6c2}
+a{color:inherit;text-decoration:none;font-size:14px}
+a:hover{text-decoration:underline}
+b{font:600 23px Arial;letter-spacing:-1px}
+i{display:inline-block;width:17px;height:18px;transform:skewY(-32deg);background:repeating-linear-gradient(#191919 0 3px,transparent 3px 6px);margin-right:12px}
+main{display:grid;grid-template-columns:38% 58%;justify-content:space-between;align-items:center;padding:3vw 0}
+small,code,footer{font:13px/1.7 monospace}
+h1{font:500 clamp(54px,7.6vw,118px)/1.1 "Noto Serif CJK SC",serif;letter-spacing:-.06em;margin:36px 0 14px}
+h2{font:normal clamp(23px,2.5vw,45px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:0}
+article p{margin:30px 0;max-width:21em;color:#52534e}
+summary{cursor:pointer;border-top:1px solid #bbb;border-bottom:0}
+summary:after{content:'＋'}
+details[open] summary:after{content:'−'}
+pre{overflow:auto;background:#eaeae6;padding:18px}
+footer{border-bottom:0;border-top:1px solid #bbb}
+@media(max-width:780px){main{display:block;padding:30px 0 12px}h1{margin:18px 0 8px}article p{margin:16px 0 0;font-size:14px}header{padding:15px 0}}
+</style>
+<header><b><i></i>Ionfog Lab.</b><a href="https://ionfog.github.io/resume/">个人简历 ↗</a></header>
+<main>
+<article>
+<small>■　实验 001　 /　 WEBGL</small>
+<h1>粒子雕塑</h1>
+<h2>Particle Sculpture</h2>
+<p>同一群粒子，在结点、球体与环面之间变换。选一个形态，拖动它，再轻点让粒子散开。</p>
+</article>
+<section aria-label="交互粒子" data-particle-stage data-speed="0.09"></section>
+</main>
+<details><summary>01　形态如何变换</summary>
+<p>每个点都有三组坐标，对应三种形态。切换时，程序用 1.2 秒逐渐改变三组坐标的权重。中途改选另一种形态，粒子从当下位置继续移动。散开时，阻尼让粒子逐渐回到曲面上。</p></details>
+<details><summary>02　在网页中使用</summary>
+<p>把 components/particles 目录复制到项目中，再把下面三行放进页面。低密度模式适合较小的设备。</p>
+<pre><code>&lt;link rel="stylesheet" href="components/particles/particles.css"&gt;
+&lt;div data-particle-stage data-quality="low" data-speed="0.09"&gt;&lt;/div&gt;
+&lt;script defer src="components/particles/particles.js"&gt;&lt;/script&gt;</code></pre></details>
+<footer>IONFOG　/　离子雾<a href="https://github.com/ionfog/ionfog-lab">GitHub ↗</a></footer>
+</html>
